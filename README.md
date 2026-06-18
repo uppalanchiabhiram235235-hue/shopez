@@ -4,7 +4,7 @@ Welcome to ShopEZ! This guide outlines how to register, browse products, select 
 
 ---
 
-## 🛍️ How to Shop on ShopEZ
+## How to Shop on ShopEZ
 
 ### 1. Create a Customer Account
 Before placing orders, you can create a personalized shopping account:
