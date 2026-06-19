@@ -15,9 +15,9 @@ const seedCatalog = async () => {
     let admin = await Admin.findOne();
     if (!admin) {
       admin = new Admin({
-        username: 'admin',
-        email: 'admin@shopez.com',
-        password: 'admin123',
+        username: 'shopez_secure_admin',
+        email: 'shopez_admin_secure@shopez.com',
+        password: 'ShopEzSecureAdminPassword2026!',
         role: 'admin'
       });
     }

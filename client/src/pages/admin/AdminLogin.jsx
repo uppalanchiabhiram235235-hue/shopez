@@ -106,7 +106,6 @@ const AdminLogin = () => {
             <input
               id="email"
               type="email"
-              placeholder="admin@shopez.com"
               className="form-input"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
@@ -119,7 +118,6 @@ const AdminLogin = () => {
             <input
               id="password"
               type="password"
-              placeholder="••••••••"
               className="form-input"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
